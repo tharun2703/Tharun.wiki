@@ -6,11 +6,11 @@
 * Photography
 
 
-|Sr. No.|Name|
-|-------|----|
-1|Table
-2|Chair
-3|TV
-4|Couch
-5|Bed
+|Sr. No.|Name|Photo|Hobbies|
+|-------|----|-----|-------|
+1|Tharun V.S.|<pic>|
+2|Bhagyashree G.|<pic>|
+3|
+4|
+5|
 
