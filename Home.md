@@ -1,1 +1,1 @@
-Welcome to the tharun wiki!
+WELCOME!
