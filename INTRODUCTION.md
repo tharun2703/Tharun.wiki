@@ -4,7 +4,7 @@
 |Sr. No.|Name|Photo|Hobbies|
 |-------|----|-----|-------|
 1|Tharun V.S.|<img src="https://github.com/tharun2703/tharun/blob/main/IMG_0356.jpg" width=200>|* Photography<br> * Listening to music<br> * Gaming 
-2|Bhagyashree G.|<pic>|
+2|
 3|
 4|
 5|
