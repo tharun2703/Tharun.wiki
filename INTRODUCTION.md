@@ -3,7 +3,7 @@
 
 |Sr. No.|Name|Photo|Hobbies|
 |-------|----|-----|-------|
-1|Tharun V.S.|<img src="https://github.com/tharun2703/tharun/blob/main/IMG_0356.jpg" width=200>|* Photography<br> * Listening to music<br> * Gaming 
+1|Tharun V.S.|<img src="https://github.com/tharun2703/tharun/blob/main/IMG_0356.jpg" width=100>|* Photography<br> * Listening to music<br> * Gaming 
 2|
 3|
 4|
